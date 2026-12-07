@@ -1,0 +1,17 @@
+{
+  "name": "interview-man-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright tests for the web test cases in my Interview Man manual QA project",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "serve:demo": "node demo-app/serve.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.10.0"
+  }
+}

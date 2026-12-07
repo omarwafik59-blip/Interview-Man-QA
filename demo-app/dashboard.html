@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - Interview Man practice app</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app-shell" data-testid="app-shell">
+    <header class="app-header">
+      <h1>Interview Man</h1>
+      <nav class="app-nav">
+        <a href="tutorial.html">Tutorial</a>
+        <a href="settings.html">Settings</a>
+        <button type="button" class="secondary" data-action="sign-out">Sign out</button>
+      </nav>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" data-testid="sidebar">
+        <h2>Your practice</h2>
+        <p class="muted">Sessions: 4<br />Average answer: 1m 40s<br />Roles practised: Software Tester</p>
+      </aside>
+
+      <main class="app-main" data-testid="main-content">
+        <section class="card" data-testid="card-start">
+          <h2>Start an interview</h2>
+          <p class="muted">Pick a role and answer five spoken questions.</p>
+          <button type="button">Start interview</button>
+        </section>
+        <section class="card" data-testid="card-progress">
+          <h2>Your progress</h2>
+          <p class="muted">You have answered 12 of 20 practice questions. Clarity improved over the last three sessions.</p>
+        </section>
+        <section class="card" data-testid="card-tips">
+          <h2>Tips</h2>
+          <p class="muted">Answer in the first person, keep to two sentences, and name the tool you used.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="app.js"></script>
+  <script>requireSignIn();</script>
+</body>
+</html>

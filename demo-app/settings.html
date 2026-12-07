@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Settings - Interview Man practice app</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app-shell" data-testid="app-shell">
+    <header class="app-header">
+      <h1>Settings</h1>
+      <nav class="app-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="tutorial.html">Tutorial</a>
+        <button type="button" class="secondary" data-action="sign-out">Sign out</button>
+      </nav>
+    </header>
+
+    <main class="settings-stack">
+      <section class="card" data-testid="section-projects">
+        <h2>Projects</h2>
+        <p class="muted">Projects you want the interviewer to ask about.</p>
+        <ul class="entry-list" data-testid="projects-list"></ul>
+        <button type="button" data-action="add" data-section="projects">Add one more project</button>
+        <form class="entry-form" data-section="projects" novalidate hidden>
+          <label for="project-name">Project name</label>
+          <input id="project-name" name="name" type="text" />
+          <label for="project-description">Description</label>
+          <input id="project-description" name="description" type="text" />
+          <label for="project-link">Link</label>
+          <input id="project-link" name="link" type="text" />
+          <p class="error" role="alert" hidden></p>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card" data-testid="section-education">
+        <h2>Education</h2>
+        <p class="muted">Degrees and courses.</p>
+        <ul class="entry-list" data-testid="education-list"></ul>
+        <button type="button" data-action="add" data-section="education">Add one more education entry</button>
+        <form class="entry-form" data-section="education" novalidate hidden>
+          <label for="education-degree">Degree</label>
+          <input id="education-degree" name="degree" type="text" />
+          <label for="education-school">Institution</label>
+          <input id="education-school" name="school" type="text" />
+          <label for="education-year">Year</label>
+          <input id="education-year" name="year" type="text" />
+          <p class="error" role="alert" hidden></p>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card" data-testid="section-work">
+        <h2>Work Experience</h2>
+        <p class="muted">Roles you have held.</p>
+        <ul class="entry-list" data-testid="work-list"></ul>
+        <button type="button" data-action="add" data-section="work">Add one more work experience entry</button>
+        <form class="entry-form" data-section="work" novalidate hidden>
+          <label for="work-title">Job title</label>
+          <input id="work-title" name="title" type="text" />
+          <label for="work-company">Company</label>
+          <input id="work-company" name="company" type="text" />
+          <label for="work-start">Start date</label>
+          <input id="work-start" name="start" type="text" />
+          <p class="error" role="alert" hidden></p>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

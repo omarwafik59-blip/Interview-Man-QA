@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tutorial - Interview Man practice app</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app-shell" data-testid="app-shell">
+    <header class="app-header">
+      <h1>Interview Man</h1>
+      <nav class="app-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="settings.html">Settings</a>
+        <button type="button" class="secondary" data-action="sign-out">Sign out</button>
+      </nav>
+    </header>
+
+    <main class="card tutorial-card">
+      <p class="step-counter" data-testid="step-counter">Step 1 of 4</p>
+
+      <section class="step" data-step="1">
+        <h2>Welcome</h2>
+        <p class="muted">Interview Man asks you interview questions out loud and records your answers.</p>
+        <div class="step-actions"><button type="button" data-action="next">Next</button></div>
+      </section>
+
+      <section class="step" data-step="2" hidden>
+        <h2>How a session works</h2>
+        <p class="muted">Each session has five questions. You speak your answer, then review the transcript.</p>
+        <div class="step-actions"><button type="button" data-action="next">Next</button></div>
+      </section>
+
+      <section class="step" data-step="3" hidden>
+        <h2>What role are you preparing for?</h2>
+        <label for="interview-type">Interview Type</label>
+        <input id="interview-type" name="interviewType" type="text" aria-describedby="interview-type-error" />
+        <p id="interview-type-error" class="error" role="alert" hidden></p>
+        <div class="step-actions"><button type="button" data-action="next">Next</button></div>
+      </section>
+
+      <section class="step" data-step="4" hidden>
+        <h2>Microphone access</h2>
+        <p class="muted">Interview Man needs your microphone to record your answers.</p>
+        <p>Status: <span class="status-value" data-testid="microphone-status">Not requested</span></p>
+        <p id="microphone-error" class="error" role="alert" hidden></p>
+        <div class="step-actions">
+          <button type="button" id="allow-microphone">Allow</button>
+          <button type="button" class="secondary" data-action="next">Next</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="tutorial.js"></script>
+</body>
+</html>

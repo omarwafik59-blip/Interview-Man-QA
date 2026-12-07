@@ -72,3 +72,5 @@ and urgency, not a triage agreed with a development team.
   handling in other configurations was not covered.
 - This work is not affiliated with the owners of the app. It was carried out as an ordinary user of
   the publicly available application.
+
+## Automated tests - 14 of the web test cases are automated with Playwright. See [PLAYWRIGHT-README.md](PLAYWRIGHT-README.md).
